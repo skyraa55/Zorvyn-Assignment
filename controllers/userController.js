@@ -1,4 +1,4 @@
-import userModel from "../models/User";
+import userModel from "../models/User.js";
 
 const getUsers = async (req,res) => {
     const users = await userModel.find();
