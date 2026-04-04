@@ -41,5 +41,4 @@ const categorySummary = async (req, res) => {
         res.status(500).json({ message: "Server error" });
     }
 }
-
 export { getSummary, categorySummary };
